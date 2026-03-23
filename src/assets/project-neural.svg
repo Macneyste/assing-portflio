@@ -1,0 +1,19 @@
+<svg width="800" height="480" viewBox="0 0 800 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neural-bg" x1="96" y1="40" x2="700" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="44" fill="url(#neural-bg)"/>
+  <rect x="92" y="84" width="616" height="310" rx="32" fill="#1E293B"/>
+  <path d="M138 315C180 260 210 224 254 224C295 224 321 274 360 274C404 274 430 154 484 154C530 154 556 250 604 250C634 250 655 226 670 204" stroke="#8B5CF6" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="254" cy="224" r="16" fill="#A5B4FC"/>
+  <circle cx="360" cy="274" r="16" fill="#A5B4FC"/>
+  <circle cx="484" cy="154" r="16" fill="#A5B4FC"/>
+  <circle cx="604" cy="250" r="16" fill="#A5B4FC"/>
+  <rect x="138" y="124" width="160" height="26" rx="13" fill="#CBD5E1" fill-opacity="0.28"/>
+  <rect x="138" y="166" width="214" height="18" rx="9" fill="#CBD5E1" fill-opacity="0.18"/>
+  <text x="138" y="372" fill="white" fill-opacity="0.94" font-family="Poppins, Arial, sans-serif" font-size="32" font-weight="600">Neural Notes</text>
+</svg>
+

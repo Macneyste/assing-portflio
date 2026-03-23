@@ -1,0 +1,26 @@
+<svg width="560" height="560" viewBox="0 0 560 560" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="robot-bg" x1="84" y1="72" x2="484" y2="488" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="robot-face" x1="170" y1="150" x2="390" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#D7F9F1"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="560" rx="280" fill="url(#robot-bg)"/>
+  <circle cx="280" cy="280" r="200" fill="#FFFFFF" fill-opacity="0.08"/>
+  <rect x="168" y="162" width="224" height="220" rx="64" fill="url(#robot-face)"/>
+  <rect x="224" y="112" width="112" height="44" rx="22" fill="#CFFAFE"/>
+  <rect x="266" y="76" width="28" height="58" rx="14" fill="#E6FFFA"/>
+  <circle cx="280" cy="68" r="24" fill="#FDE68A"/>
+  <rect x="206" y="220" width="56" height="56" rx="28" fill="#0F766E"/>
+  <rect x="298" y="220" width="56" height="56" rx="28" fill="#0F766E"/>
+  <circle cx="234" cy="248" r="12" fill="#A7F3D0"/>
+  <circle cx="326" cy="248" r="12" fill="#A7F3D0"/>
+  <rect x="218" y="314" width="124" height="22" rx="11" fill="#99F6E4"/>
+  <rect x="150" y="394" width="260" height="38" rx="19" fill="#E2E8F0" fill-opacity="0.85"/>
+  <rect x="124" y="430" width="64" height="24" rx="12" fill="#CCFBF1"/>
+  <rect x="372" y="430" width="64" height="24" rx="12" fill="#CCFBF1"/>
+</svg>
